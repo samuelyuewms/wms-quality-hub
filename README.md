@@ -1,11 +1,11 @@
 # WMS Quality Hub
 
-Public demonstration of a welding register for Waites Mechanical Services. All nine sample records are fictional. Do not use them to authorise welding work or enter confidential information.
+[Download the public demo](demo.html) to explore nine fictional records. Never use the demo for work authorisation.
 
-## Open the demo
+## Protected register
 
-Download [index.html](https://raw.githubusercontent.com/samuelyuewms/wms-quality-hub/main/index.html) using Save link as, then open the saved file in Chrome or Edge. No installation or server is needed.
+Open your separately distributed locked HTML file directly in Chrome or Edge and enter your shared password. Alternatively, open a trusted copy of index.html and select the locked file. Decryption runs locally. No records or passwords are stored in this repository.
 
-Search for DEMO-WPS-001 and select the row to explore its linked qualification record and certificate. The review queue shows a sample item for checking. Export the filtered view as CSV.
+Use Sign out when finished. The register locks after 15 minutes without interaction in the main page. Saved files and earlier unencrypted copies remain readable. Encrypted notes stay in this browser and are not synced.
 
-Notes are stored locally in your browser when supported. They are not synced to GitHub or shared with other users.
+This prototype does not provide individual accounts, password recovery or central revocation. Keep passwords and private files separate. Do not commit private data.
